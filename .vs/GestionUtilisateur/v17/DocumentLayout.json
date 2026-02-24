@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|c:\\users\\jadel\\documents\\vpprojects\\gestionutilisateur\\gestionutilisateur\\controller\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|solutionrelative:gestionutilisateur\\controller\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|c:\\users\\jadel\\documents\\vpprojects\\gestionutilisateur\\gestionutilisateur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|solutionrelative:gestionutilisateur\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|c:\\users\\jadel\\documents\\vpprojects\\gestionutilisateur\\gestionutilisateur\\repository\\userrepositoryimplement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|solutionrelative:gestionutilisateur\\repository\\userrepositoryimplement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|c:\\users\\jadel\\documents\\vpprojects\\gestionutilisateur\\gestionutilisateur\\service\\userserviceimp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|solutionrelative:gestionutilisateur\\service\\userserviceimp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|c:\\users\\jadel\\documents\\vpprojects\\gestionutilisateur\\gestionutilisateur\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|solutionrelative:gestionutilisateur\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|c:\\users\\jadel\\documents\\vpprojects\\gestionutilisateur\\gestionutilisateur\\service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|solutionrelative:gestionutilisateur\\service\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|c:\\users\\jadel\\documents\\vpprojects\\gestionutilisateur\\gestionutilisateur\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6607E45-D746-4B20-8983-35F96DABFE6A}|GestionUtilisateur\\GestionUtilisateur.csproj|solutionrelative:gestionutilisateur\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\Program.cs",
+              "RelativeDocumentMoniker": "GestionUtilisateur\\Program.cs",
+              "ToolTip": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\Program.cs",
+              "RelativeToolTip": "GestionUtilisateur\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAACQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T21:05:05.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\model\\User.cs",
+              "RelativeDocumentMoniker": "GestionUtilisateur\\model\\User.cs",
+              "ToolTip": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\model\\User.cs",
+              "RelativeToolTip": "GestionUtilisateur\\model\\User.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAxwCIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:17:12.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\controller\\UserController.cs",
+              "RelativeDocumentMoniker": "GestionUtilisateur\\controller\\UserController.cs",
+              "ToolTip": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\controller\\UserController.cs",
+              "RelativeToolTip": "GestionUtilisateur\\controller\\UserController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAACQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T15:08:59.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserServiceImp.cs",
+              "DocumentMoniker": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\service\\UserServiceImp.cs",
+              "RelativeDocumentMoniker": "GestionUtilisateur\\service\\UserServiceImp.cs",
+              "ToolTip": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\service\\UserServiceImp.cs",
+              "RelativeToolTip": "GestionUtilisateur\\service\\UserServiceImp.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T14:45:30.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\service\\IUserService.cs",
+              "RelativeDocumentMoniker": "GestionUtilisateur\\service\\IUserService.cs",
+              "ToolTip": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\service\\IUserService.cs",
+              "RelativeToolTip": "GestionUtilisateur\\service\\IUserService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T14:44:20.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserRepositoryImplement.cs",
+              "DocumentMoniker": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\repository\\UserRepositoryImplement.cs",
+              "RelativeDocumentMoniker": "GestionUtilisateur\\repository\\UserRepositoryImplement.cs",
+              "ToolTip": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\repository\\UserRepositoryImplement.cs",
+              "RelativeToolTip": "GestionUtilisateur\\repository\\UserRepositoryImplement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T14:41:55.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\repository\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "GestionUtilisateur\\repository\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\jadel\\Documents\\VPProjects\\GestionUtilisateur\\GestionUtilisateur\\repository\\IUserRepository.cs",
+              "RelativeToolTip": "GestionUtilisateur\\repository\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-21T14:41:37.26Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
